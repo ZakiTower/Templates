@@ -1,0 +1,29 @@
+{
+  "name": "Ethereum Mainnet ERC20",
+  "version": "0.0.5",
+  "description": "ERC20 transfers",
+  "author": "Pulsy Atria team",
+  "config": {
+    "source": {
+      "networkId": "ethereum-mainnet",
+      "dataType": "BlockWithLogs",
+      "startBlock": null,
+      "endBlock": null
+    },
+    "runtime": {
+      "errorHandling": "ContinueOnError",
+      "filter": {
+        "path": "filter.js",
+        "config": "filter-config.json"
+      },
+      "function": {
+        "path": "function.js",
+        "config": "function-config.json"
+      }
+    },
+    "destination": {
+      "outputs": ["api-com-webhook"],
+      "errorHandling": "ContinueOnError"
+    }
+  }
+}
