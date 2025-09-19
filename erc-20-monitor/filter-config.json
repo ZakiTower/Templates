@@ -6,8 +6,8 @@
     },
     "Test_Test124": {
         "label": "Test 2",
-        "type": "String",
-        "value": "124"
+        "type": "Number",
+        "value": 124
     },
     "Test_Test125": {
         "label": "Test 3",

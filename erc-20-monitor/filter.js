@@ -17,6 +17,7 @@ function main(stream) {
 
     const test1 = {{Test_Test123}};
     const test2 = new ethers.Interface({{Test_Test124}});
+    const test3 = {{Test_Test125}};
 
     const transferTopic = iface.getEvent("Transfer").topicHash;
     const logs = (stream.Data || []).filter(log =>
