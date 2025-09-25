@@ -1,7 +1,5 @@
 {
     "Test_Test": {
-        "label": "Test 1",
-        "type": "String",
         "value": "123"
     }
 }
