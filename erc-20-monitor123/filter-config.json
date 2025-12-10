@@ -8,15 +8,17 @@
         "value": null
     },
     "TOKEN_ADDRESS": {
+        "description": "соси хуй",
         "optional": true,
         "value": null
     },
     "FROM_ADDRESS": {
-        "optional": true,
+        "optional": false,
         "value": null
     },
     "TO_ADDRESS": {
-        "optional": true,
+        "description": "соси два",
+        "optional": false,
         "value": null
     }
 }
