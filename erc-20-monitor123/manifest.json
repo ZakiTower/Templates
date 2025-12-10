@@ -1,0 +1,25 @@
+{
+  "name": "ERC-20 Transfers feed 123",
+  "version": "0.9.0",
+  "description": "Filter Token Transactions - Configure Minimum/Maximum Values & Track Specific ERC-20 Transfers",
+  "author": "Pulsy Atria team",
+  "config": {
+    "source": {
+      "networkId": "ethereum-mainnet",
+      "dataType": "BlockWithLogs",
+      "startBlock": null,
+      "endBlock": null
+    },
+    "runtime": {
+      "errorHandling": "ContinueOnError",
+      "filter": {
+        "path": "filter.js",
+        "config": "filter-config.json"
+      },
+    },
+    "destination": {
+      "outputs": ["api-com-webhook"],
+      "errorHandling": "ContinueOnError"
+    }
+  }
+}

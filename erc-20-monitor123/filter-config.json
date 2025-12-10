@@ -1,0 +1,22 @@
+{
+    "MIN_VALUE_WEI": {
+        "optional": true,
+        "value": null
+    },
+    "MAX_VALUE_WEI": {
+        "optional": true,
+        "value": null
+    },
+    "TOKEN_ADDRESS": {
+        "optional": true,
+        "value": null
+    },
+    "FROM_ADDRESS": {
+        "optional": true,
+        "value": null
+    },
+    "TO_ADDRESS": {
+        "optional": true,
+        "value": null
+    }
+}
